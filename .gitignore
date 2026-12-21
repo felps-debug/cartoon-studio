@@ -3,6 +3,12 @@ node_modules/
 __pycache__/
 cartoon/episodios/*
 !cartoon/episodios/.gitkeep
+!cartoon/episodios/01-pote-de-azeitona/
+!cartoon/episodios/02-lagarto-v2/
+mix.wav
+folha*.jpg
 cartoon/final/*
 !cartoon/final/00-piloto-bigode-v2.mp4
 !cartoon/final/11-gancho-aprovado.mp4
+!cartoon/final/01-pote-de-azeitona-v2-60fps.mp4
+!cartoon/final/02-lagarto-v2.mp4

@@ -2,7 +2,7 @@
 
 Skills do Claude Code para criar vídeos verticais em flat cartoon: ideia, roteiro, animação, voz e MP4 pronto para o Instagram. O desenho é feito em código, sem IA de imagem.
 
-**Veja o resultado:** [piloto do Seu Bigode](cartoon/final/00-piloto-bigode-v2.mp4) e [gancho aprovado](cartoon/final/11-gancho-aprovado.mp4).
+**Veja o resultado:** [piloto do Seu Bigode](cartoon/final/00-piloto-bigode-v2.mp4), [gancho aprovado](cartoon/final/11-gancho-aprovado.mp4), [o pote de azeitona](cartoon/final/01-pote-de-azeitona-v2-60fps.mp4) e [o lagarto](cartoon/final/02-lagarto-v2.mp4).
 
 ## Instalar
 
@@ -32,6 +32,7 @@ Para testar sem chave, peça: "monta o vídeo do roteiro 03 com voz provisória"
 - `.claude/skills/cartoon-ideias`: ideias e ganchos.
 - `.claude/skills/cartoon-roteiro`: formatos, roteiros aprovados e os recusados com o motivo.
 - `.claude/skills/cartoon-video`: motor de animação, personagens, câmera, som, render e conferência.
+- `cartoon/episodios/`: dois vídeos completos, com código e voz gravada, para estudar e refazer. São anteriores ao ritmo atual: para vídeo novo, siga a skill.
 - `cartoon/`: roteiros, sons, música, banco de ideias e vídeos prontos.
 
 As skills guardam o que já foi aprovado e reprovado. Quando algo der certo ou errado, peça ao Claude para registrar.
