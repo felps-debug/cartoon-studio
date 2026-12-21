@@ -1,0 +1,8 @@
+.env
+node_modules/
+__pycache__/
+cartoon/episodios/*
+!cartoon/episodios/.gitkeep
+cartoon/final/*
+!cartoon/final/00-piloto-bigode-v2.mp4
+!cartoon/final/11-gancho-aprovado.mp4
