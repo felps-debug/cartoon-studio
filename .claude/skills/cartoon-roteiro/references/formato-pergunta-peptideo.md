@@ -24,6 +24,31 @@ Se o peptídeo não resolve a trava, troque a ideia.
 6. **Semana 4, uns 11 s:** a mesma cena da semana 3, com outro final. **A parte do corpo da pergunta volta aqui.** Alguém de fora reage.
 7. **Final, uns 4 s:** a pergunta que ficou aberta + "Comenta [OBJETO] que eu te conto."
 
+## O jeito dele (2026-12-22, régua mais recente)
+
+Ele reescreveu à mão "O abdômen e o espelho" e mandou refazer os outros sete igual. Leia `<cartoon>/roteiros/04-abdomen-espelho.md` antes de escrever, se ele existir. Onde isto contradiz o resto, vale isto.
+
+| Minha versão | O que ele escreveu | Regra |
+|---|---|---|
+| "Dói pra rir, dói pra tossir" solto | "usa a barriga pra tudo, **por isso**, ela dói pra rir" | Diga a ligação em voz alta |
+| "todo mundo que chega na sua casa tem que apertar também" | "É aonde você fica feliz e começa a achar que tá crescendo algo" | Semana 2 fecha com o que a pessoa sente e acredita, não com piada. É essa crença que a semana 3 derruba |
+| "Nada." | "... e nada. Vira de lado... e nada." | Na trava, ele tenta duas vezes, com a mesma resposta |
+| "E o pior: o seu vizinho..." | "Você sai de casa e vê o seu vizinho" | A virada começa com uma cena, sem "E o pior" |
+| "Peptídeo." | "Peptídeo?" | É a dúvida da pessoa, não anúncio |
+| "a encomenda era pra você mesmo" | "chega a mesma encomenda, só que dessa vez era pra você mesmo" | Repita o objeto e explique, sem deixar subentendido |
+| "Um só." | "Um só, mas aparece." | A vitória é pequena, e a frase confirma |
+| "o que tava escrito" | "qual peptídeo tava escrito" | O final diz a palavra peptídeo |
+
+**Copie o jeito, nunca as frases.** Na primeira tentativa, os sete saíram com "É aonde você fica feliz e começa a achar", "passa a madrugada pesquisando", a trava em dobro e um frasquinho caindo do nada. Reprovado: "os roteiros estão tudo igual". Num lote:
+
+- As frases da coluna do meio são só do espelho. Não reaproveite nenhuma.
+- Cada vídeo tem um jeito próprio de o peptídeo aparecer: alguém fala na cara, escreve no braço, receita que ninguém lê, alarme no almoço, grupo do futebol, aba aberta no computador, conselho da senhora da ladeira.
+- Mude também a reação dele, o formato da trava e a última frase.
+- As semanas podem começar de jeitos diferentes.
+- Antes de mostrar, leia os roteiros em sequência e procure trechos de quatro palavras iguais entre eles. Sobram só os comuns, como "na primeira semana, você".
+
+Tempo: a versão dele deu 84 s, então até uns 85 s serve neste formato. Corrija só a digitação dele na cópia que vai para a voz; não "melhore" as frases.
+
 ## Regras deste formato
 
 - **Responda à pergunta do gancho.** Na primeira versão o fígado sumia depois da semana 2.

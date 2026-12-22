@@ -9,18 +9,19 @@ O vídeo prende por duas coisas: o personagem **reage a cada frase, com uma aç�
 
 Tudo é desenhado em JavaScript (canvas) e juntado no ffmpeg. 1080x1920, 60 fps (os números de quadro das folhas também são a 60). `<skill>` é a pasta deste arquivo. `<cartoon>` é a pasta de trabalho: `cartoon/` na raiz do projeto ou, se ela não existir ali, `~/edicao/cartoon`.
 
-Leia `references/ritmo-e-gancho.md`, `references/decupagem.md` e `references/atuacao.md` antes de animar e `references/erros.md` antes de conferir. O gancho aprovado, com código completo, está em `exemplos/gancho-lagarto/`: use como padrão de ritmo, câmera e transição, sem repetir a história.
+Leia `references/ritmo-e-gancho.md`, `references/decupagem.md`, `references/raio-x.md` e `references/atuacao.md` antes de animar e `references/erros.md` antes de conferir. O gancho aprovado, com código completo, está em `exemplos/gancho-lagarto/`: use como padrão de ritmo, câmera e transição, sem repetir a história.
 
 ## Fluxo
 
-1. **Roteiro.** Aprovado por ele, em qualquer duração de 30 a 80 s. Não mude a fala para encaixar piada. O roteiro vem da skill `cartoon-roteiro`, em `<cartoon>/roteiros/`. Se ele pedir vídeo sem roteiro, faça o texto por ela e espere o ok.
-2. **Crie o episódio:** `python <skill>/scripts/novo.py NN-nome roteiro.md`. A pasta sai em `<cartoon>/episodios/`, já com a fala em `roteiro.txt`. Trabalhe nela; nunca edite `base/` nem episódio aprovado.
+1. **Roteiro.** Aprovado por ele, em qualquer duração de 30 a 90 s. Não mude a fala para encaixar piada. O roteiro vem da skill `cartoon-roteiro`, em `<cartoon>/roteiros/`. Se ele pedir vídeo sem roteiro, faça o texto por ela e espere o ok.
+2. **Crie o episódio:** `python <skill>/scripts/novo.py NN-nome roteiro.md`. Se o arquivo trouxer vários roteiros, ponha o número no fim: `novo.py 05-tambor roteiros.md 4`. A pasta sai em `<cartoon>/episodios/`, já com a fala em `roteiro.txt`. Trabalhe nela; nunca edite `base/` nem episódio aprovado.
 3. **Tempos provisórios.** Rode `python voz.py --provisoria`. Sai a lista `índice:palavra@segundo` sem gastar crédito.
 4. **Lista de planos**, antes de tudo. Se o roteiro tiver a seção `## Planos`, parta dela. Siga `references/decupagem.md`: personagem em 40 a 60% do tempo, explicação em tela cheia sem ele, plano novo a cada 2 a 4 s. Monte com `planos.js` e confira com `node filme.js planos` (o comando só existe depois de ligar o `planos.js` no `filme.js`, com o código de `decupagem.md`; o piloto da base não usa). Não comece a animar com aviso no relatório.
    **Tabela de reações** para os planos com personagem. É aqui que entram a graça visual e o exagero, não na fala. Uma linha por grupo de palavras: o que ele sente, o que faz com o corpo, o que mais reage (cachorro, objeto, cenário). Uma ação principal por frase, com pausa para ler; olho, sobrancelha e cachorro reagem a ela. Se a ação não dá para entender sem ler a legenda, troque a ação.
 5. **Anime em `filme.js`.** O arquivo vem com o piloto inteiro como exemplo: troque `grupos`, a seção ATUAÇÃO, os objetos, a CENA e as `marcas`. Os índices de palavra são do texto antigo, então refaça todos.
 6. **Folhas de conferência:** `node filme.js folha f.jpg 0-840-10 200 11` (início-fim-passo, largura, colunas) e depois quadros grandes dos momentos delicados: `node filme.js folha f.jpg 64,76,312 540 3`. Olhe e corrija. Rode também com `guia` no fim e tire da área vermelha tudo que importa (ver Área segura do Instagram).
-7. **Piloto primeiro.** Em personagem, cenário ou estilo novo, mostre 10 a 15 s antes de animar o resto.
+7. **Raio X aprovado antes de animar.** Todo vídeo tem. Faça a folha de `references/raio-x.md` com a anatomia conferida, mostre e espere o ok.
+   **Piloto primeiro.** Em personagem, cenário ou estilo novo, mostre 10 a 15 s antes de animar o resto.
 8. **Voz:** `python voz.py 1.1`. Grava com o Will uma vez e reaproveita. Logo depois rode `python confere_voz.py`: se apontar trecho embolado, avise e peça para ele ouvir antes de animar em cima. Os tempos mudam e a animação acompanha sozinha. Olhe as folhas de novo.
 9. **Som:** troque a lista de eventos em `som.py` e rode. Um som por acontecimento visível, usando as `marcas`.
 10. **Render e conferência:** `python render.py <cartoon>/final/NN-nome-v1.mp4` e `python conferir.py` no mesmo arquivo. Abra a `folha.jpg`.
@@ -37,6 +38,8 @@ Leia `references/ritmo-e-gancho.md`, `references/decupagem.md` e `references/atu
 | `bigode.js` | `bigode()` e `caramelo()` | para rosto, mão ou roupa nova |
 | `planos.js` | Cortes, entradas e relatório de planos | não |
 | `dentro.js` | Corpo em raio X, tela cheia | para outra visão de dentro |
+| `raiox.js` | Raio X sobre o próprio personagem, na mesma pose | para parte do corpo nova |
+| `cotovelo.js` | Raio X aprovado do cotovelo: `telaCotovelo` em tela cheia, `bracoNele` sobre o personagem. É o padrão de capricho e de anatomia para as próximas peças | para outra articulação |
 | `mola.js` | Canais do corpo e suas molas | raramente |
 | `palco.js` | Legenda, título, contador, tremor, borrão, comandos | raramente |
 | `camera.js` | Câmera de plano contínuo e mergulho de um lugar para outro | não |

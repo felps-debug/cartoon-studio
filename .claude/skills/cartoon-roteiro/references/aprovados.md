@@ -64,6 +64,12 @@ Então quando você tiver lá, às quatro da tarde, com a geladeira aberta, só 
 - Cada parte responde à anterior: o aviso some rápido, o do lagarto dura, virou remédio.
 - A geladeira volta no final, com o lagarto do lado.
 
+## Lote de 2026-12-22: oito aprovados
+
+`<cartoon>/roteiros/04` a `11`. O 04 (espelho) foi reescrito por ele e é a régua mais recente do jeito dele. Os outros foram aprovados na terceira versão, depois que a segunda saiu com as mesmas frases em todos. Leia o 04 e mais dois antes de escrever outro.
+
 ## Cenas já gastas
+
+Do lote de 2026-12-22: encomenda na casa errada, zelador, chave esquecida, nome escrito no braço, sogra no banheiro, receita que ninguém lê, tapete na calçada, sobrinho batucando, alarme no almoço, grupo do futebol, gandula, aba da colega, senha do wi-fi, senhora da couve, rato na esteira.
 
 Feijoada e três garfadas, bermuda caindo, compras na escada, pote de azeitona, careta com halter, geladeira aberta às quatro da tarde, sobra no prato, churrasco falando de caneta, pudim da sogra, caixinha atrás da margarina, mão que procura o copo.

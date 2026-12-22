@@ -18,7 +18,20 @@ Uma ideia boa aqui é um **caso que acontece com a pessoa**: ela quer algo, algo
 
 Desde 2026-12-21 as ideias saem assim, salvo pedido diferente. A voz pergunta "O que acontece com [parte do corpo] se você [ação] por trinta dias?" e a tela já mostra a ação com o corpo em raio X. A ação ajuda, trava na semana 3, e um peptídeo resolve **aquela trava**.
 
-Entregue numa tabela: pergunta, o que aparece na tela junto com ela, trava da semana 3, peptídeo, e se a base científica é forte, média ou fraca. Comece pelo peptídeo e procure a dor que combina com ele. Se ele entraria forçado, a ideia sai da lista. Nunca apresente estudo em animal como prova em gente.
+Comece pelo peptídeo e procure a dor que combina com ele. Entregue cada ideia em bloco, não em tabela, nesta ordem:
+
+1. **Pergunta:** o gancho, pronto para falar.
+2. **Na tela:** o que aparece junto com a pergunta.
+3. **Trava da semana 3:** o que a ação sozinha não resolve.
+4. **Peptídeo:** o nome e o que ele faz no corpo, em uma frase simples.
+5. **O que o gancho tem a ver com ele:** a corrente completa, da parte do corpo da pergunta até o peptídeo, sem pular passo. Exemplo: "a garganta fecha → um dos motivos é gordura em volta dela → dormir de lado ajuda, mas não tira essa gordura → a tirzepatida tira a fome, a pessoa emagrece e a garganta fica com mais espaço".
+6. **Base:** forte, média ou fraca, e por quê.
+
+O item 5 é obrigatório: o usuário precisa entender a ligação sem conhecer o peptídeo (pedido dele em 2026-12-22). Se a corrente não fecha em até quatro passos, ou só fecha com "ajuda na saúde em geral", o peptídeo está forçado e a ideia sai da lista. Nunca apresente estudo em animal como prova em gente. A ligação tem que ser óbvia: "garganta e dormir de lado com tirzepatida" foi recusada por não ter nada a ver.
+
+Só peptídeo em frasco. Nada de creme, cosmético ou outro produto que contém peptídeo: não é o assunto destes vídeos (2026-12-22).
+
+Varie os peptídeos: existem muitos, então não fique só nos de emagrecer nem só nos mais conhecidos. Numa lista, use um peptídeo diferente por ideia e avise quais não aparecem no catálogo do usuário, se ele tiver um.
 
 ## Pedido de ideias em outro formato
 

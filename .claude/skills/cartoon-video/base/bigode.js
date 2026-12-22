@@ -5,12 +5,12 @@ const B='#e8a878',S='#c47f56',SH='#1f8a5b',SS='#15663f',CB='#4a3a38',CM='#fbfaf5
 const troca=(L,t)=>{let i=L.length-1;while(i>0&&L[i][0]>t)i--;const d=t-L[i][0];return[L[i][1],i?1-.5*exp(-13*d)*cos(34*d):1,d]} // troca de boca/olho com estalo
 function traco(p,k,w){P('M'+p.map(q=>q[0].toFixed(2)+' '+q[1].toFixed(2)).join('L'),k,w)}
 function osso(x,y,x2,y2,w,v,b=B,s=S){const h=hypot(x2-x,y2-y),a=w/2,c=v/2;G(x,y,1,atan2(y2-y,x2-x)-PI/2,()=>{const d=`M${-a} 0A${a} ${a} 0 0 1 ${a} 0L${c} ${h}A${c} ${c} 0 0 1 ${-c} ${h}Z`;P(d,b);clip(d,()=>R(-a-1,-a-2,w*.34,h+w+6,s))})}
-function perna(j,v,t){const hx=v.hx+j*30,hy=v.hy+4,fx=j*v.pa+(j>0?v.pr*26:0),ca=max(0,v.hy-125),fy=164+ca-(j>0?abs(v.pr)*16:0),[kx,ky]=ik(hx,hy,fx,fy,max(80,hypot(fx-hx,fy-hy)/1.97),-j),p=[]
+function perna(j,v,t){const hx=v.hx+j*30,hy=v.hy+4,fx=j*v.pa+(j>0?v.pr*26:0)+(v.solto||0)*v.hx,ca=max(0,v.hy-125),solto=v.solto||0,fy=164+ca-(j>0?abs(v.pr)*16:0)+solto*v.hy,[kx,ky]=ik(hx,hy,fx,fy,max(80,hypot(fx-hx,fy-hy)/1.97),-j),p=[]
  const ox=(kx-(hx+fx)/2)*j>=0?kx:hx+fx-kx
  for(let i=0;i<=20;i++){const u=i/20,a=(1-u)**2,b=2*u*(1-u),c=u*u,q=1.55,mx=(hx+fx)/2+(ox-(hx+fx)/2)*q,my=(hy+fy)/2+(ky-(hy+fy)/2)*1
   p.push([a*hx+b*mx+c*fx+v.gel*26*sin(u*PI*2.6-t*25+j)*sin(PI*u)**.8,a*hy+b*my+c*fy])}
  const d=p.map(([x,y])=>[x-12.5,y]);traco(p,B,42);traco(d.slice(0,-1),S,14)
- G(fx,170+ca-(j>0?abs(v.pr)*16:0),1,(j>0?-v.pr*.25:0)+v.gel*.12*sin(t*25+j*2),()=>{R(-28,15,58,11,'#1f56a8',5);P('M-22 18Q-25 -16 0 -18Q25 -16 22 18Z',B);for(let i=0;i<4;i++)E(-15+i*10,15,6,6,B);P('M-19 12Q0 -18 19 12','#1f56a8',7)})
+ G(fx,170+ca-(j>0?abs(v.pr)*16:0)+solto*v.hy,1,(j>0?-v.pr*.25:0)+v.gel*.12*sin(t*25+j*2),()=>{R(-28,15,58,11,'#1f56a8',5);P('M-22 18Q-25 -16 0 -18Q25 -16 22 18Z',B);for(let i=0;i<4;i++)E(-15+i*10,15,6,6,B);P('M-19 12Q0 -18 19 12','#1f56a8',7)})
  const b=p.slice(0,11);traco(b,SH,60);traco(b.map(([x,y])=>[x-20,y]),SS,18);const[e,f]=[b[9],b[10]],an=atan2(f[1]-e[1],f[0]-e[0]);L(f[0]+27*sin(an),f[1]-27*cos(an)+14,f[0]-27*sin(an),f[1]+27*cos(an)+14,'#ffffff66',4)
  if(v.dor>.02)for(let i=0;i<2;i++){const u=(t*1.5+i*.5)%1;A(v.dor*(1-u),()=>E(p[7][0],p[7][1],8+u*34,8+u*34,'#ff3d4d',5))}}
 function mao(x,y,j,tipo,q=1,t=0){G(x,y,j*q,0,()=>{
@@ -45,6 +45,7 @@ function cabeca(v,bt,ot,t){const fx=v.ht*24,fy=v.hn*13
   for(const j of[-1,1])G(gx*.35+fx*.1,30+gy*.12,j,-.05+gy*.012+j*gx*.008+(b==='riso'?-.13:b==='triste'?.12:0),()=>{P(`M-3 -6Q26 -16 46 2Q60 12 78 ${-8+gy*.7}Q76 28 44 26Q14 24 -3 10Z`,CB);P('M8 0Q28 -5 46 9','#6e5853',5)},1)})}
 // v = leitor de canais; o = {boca, olho, mE, mD (listas de troca), botao, frente(fn)}
 function bigode(le,t,o){const v={};for(const k of['hx','hy','tl','st','cx','cy','hr','ht','hn','lx','ly','rx','ry','o','px','py','sb','bt','sa','inc','ve','pa','gel','dor','pr','by','bx','gy','gx','ky','kx'])v[k]=le(k,t)
+ v.solto=o.solto||0 // 1 = pés fora do chão, acompanham o quadril (pendurado)
  // só respiração lenta; ofegante quando ve sobe. Nada de balanço de repouso em cabeça, mão, cabelo ou bigode
  const r=.8*sin(t*1.9)+v.ve*2.4*sin(t*4.9);v.cy+=r;v.st+=.002*r;v.inc+=1.1*r
  if(v.gel>.05){v.hx+=v.gel*7*sin(t*25);v.cx-=v.gel*6*sin(t*25-.6)}
